@@ -39,7 +39,7 @@ I have experience with modern web technologies and I am passionate about creatin
 ## 📞 Contact Me
 - 📱 Phone: **+8801787987687**  
 - 📧 Email: **mdasadofficial1@gmail.com**  
-- 💼 LinkedIn: [My LinkedIn Profile](https://linkedin.com/in/md-asaduszaman-mia)
+- 💼 LinkedIn: [LinkedIn Profile](https://linkedin.com/in/md-asaduszaman-mia)
 
 ---
 
